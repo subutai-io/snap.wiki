@@ -21,6 +21,9 @@ Instance configure details:
 3) Import management container
 `subutai import management`
 
+## GCE
+Now we are working with prepare core16 image for GCE.
+
 ## Notes:
 For now we does not have release snap, and `snap install subutai` will install old dev version.
 for tests, please use dev version.
