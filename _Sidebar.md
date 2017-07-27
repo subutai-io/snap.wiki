@@ -4,6 +4,10 @@
 
 [**Subutai Network**](https://github.com/subutai-io/snap/wiki/Subutai-Network)
 
+[**Create Ubuntu Core 16 cloud peer**](https://github.com/subutai-io/snap/wiki/Create-Ubuntu-Core-16-cloud-peer)
+
+[**Migration from Snappy Ubuntu 15 to Ubuntu Core 16**](https://github.com/subutai-io/snap/wiki/Migration-from-Snappy-Ubuntu-15-to-Ubuntu-Core-16)
+
 <details><summary><a href=https://github.com/subutai-io/snap/wiki/FAQ><b>FAQ</b></a></summary>
    
    [What should I do when I see DUP packets when using the ping command?](https://github.com/subutai-io/snap/wiki/What-should-I-do-if-I-see-DUP-packets-during-ping-command%3F)   
