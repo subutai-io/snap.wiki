@@ -54,8 +54,11 @@ ubuntu-image  0.12+real1    44    canonical   devmode
 
 The Subutai Snap contains the p2p daemon. Do **NOT** install p2p via a package on the same system. They will conflict with one another. If the system is headed (a desktop distribution) and you want to use it to access your environments, then skip the p2p package installation, and only install the tray package. The tray will automatically adjust to use the snap p2p binary to talk to the daemon in client mode.
 
+### Known problems with the installation
+If you faced a problem with installing the snap package, please check details [here](https://github.com/subutai-io/snap/wiki/Installation-of-snap-package-failed-on-VM).
+
 ## Initialization of BTRFS storage volume for Subutai
-Subutai require a BTRFS volume to be mounted to store containers and templates for containers. 
+Subutai requires a BTRFS volume to be mounted to store containers and templates for containers. 
 
 Use the following command to add a BTRFS storage volume:
 
