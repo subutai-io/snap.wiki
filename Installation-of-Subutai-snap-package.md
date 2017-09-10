@@ -24,6 +24,7 @@ Here is a short description for common installation of Subutai snap package on t
 * tcp/80 - Virtual web services;
 * tcp/443 - Secure virtual web services; 
 * udp/6881 - P2P deamon;
+* tcp/8086 - Database storage for metrics; 
 * tcp/8443 - Subutai Console web interface;
 * tcp/8444 - Subutai Console Bi-Directional SSL interconnection; 
 
