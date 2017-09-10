@@ -1,4 +1,4 @@
-There are a [number](https://snapcraft.io/) of Linux distributions support snap packages.  
+There are a [number](https://snapcraft.io/) of Linux distributions that support snap packages.  
 
 Here is a short description for common installation of Subutai snap package on the system with snapd. 
 
@@ -9,7 +9,7 @@ Here is a short description for common installation of Subutai snap package on t
 * MEMORY: 2GB or more (8GB+ recommended)
 * NICS: 1
 
-> NOTE: The second hard disk (HDD2) will be used for container storage. It can also be a partition or LV on the the first drive. 
+> NOTE: The second hard disk (HDD2) will be used for container storage. It can also be a partition or LV on the first drive. 
 
 ## OS requirements 
 1) It's highly recommended to use a freshly installed operating system;
