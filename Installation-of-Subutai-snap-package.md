@@ -99,7 +99,9 @@ You Subutai Peer is ready to use now. Follow the [post installation guide](https
 * Ubuntu Core 16.04
 * Ubuntu Server 16.04.3, 17.04
 * Ubuntu Desktop 16.04.3, 17.04
+* Debian Stretch
 * Mint 18.2
+
 
 TODO - Test Debian and Fedora
 
