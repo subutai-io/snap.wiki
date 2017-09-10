@@ -1,3 +1,5 @@
+> If you're want a quick and easy desktop installation inside a virtual machine using VirtualBox try the [Launcher from the website](https://subutai.io/installation.html).
+
 There are a [number](https://snapcraft.io/) of Linux distributions that support snap packages.  
 
 Here is a short description for common installation of Subutai snap package on the system with snapd. 
