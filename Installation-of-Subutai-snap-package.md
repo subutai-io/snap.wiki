@@ -102,7 +102,4 @@ You Subutai Peer is ready to use now. Follow the [post installation guide](https
 * Debian Stretch
 * Mint 18.2
 
-
-TODO - Test Debian and Fedora
-
 Let us know what your experiences are on other operating systems that support snapd. We will update our documentation! Please note any special cases.
