@@ -35,8 +35,14 @@ Here is a short description for common installation of Subutai snap package on t
 * tcp/8443 - Subutai Console web interface;
 * tcp/8444 - Subutai Console Bi-Directional SSL interconnection; 
 
-## Installation snap package 
-The host should be connected to the Internet. 
+## Installing the snap package
+
+The host should be connected to the Internet, be systemd based, and have snapd installed. If snapd is not installed, you'll need to figure out how for your distribution. The Ubuntu Distribution flavors all come with snapd installed as of 16.04.3. The snapd can be installed for following distributions using these commands:
+
+* Mint, Debian: `sudo apt-get install snapd`
+* Fedora 24: `sudo dnf install snapd; sudo systemctl enable --now snapd.socket`
+
+### Snap Installation Command
 
 And you just need to execute the single command: 
 
@@ -88,12 +94,11 @@ You Subutai Peer is ready to use now. Follow the [post installation guide](https
 
 ## List of already tested operating systems:
 
-* Ubuntu Core 16.04;
-* Ubuntu Server 16.04;
-* Ubuntu Server 17.04; 
-* Ubuntu Desktop 16.04;
-* Ubuntu Desktop 17.04;
-* Mint 18.2.
+* Ubuntu Core 16.04
+* Ubuntu Server 16.04.3, 17.04
+* Ubuntu Desktop 16.04.3, 17.04
+* Debian Stretch, Jessie
+* Mint 18.2
 
 TODO - Test Debian and Fedora
 
