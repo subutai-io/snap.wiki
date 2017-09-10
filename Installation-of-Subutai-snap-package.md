@@ -5,9 +5,11 @@ Here is a short description for common installation of Subutai snap package on t
 ## Hardware requirements 
 * CPU: Core i3 or higher
 * HDD: 8GB or more
-* HDD2: 8GB or more (80GB+ recommended)
+* HDD2: 8GB or more (80GB+ recommended) **(Could be partition)** 
 * MEMORY: 2GB or more (8GB+ recommended)
 * NICS: 1
+
+> NOTE: The second hard disk or partition will be used for container storage. 
 
 ## OS requirements 
 1) It's highly recommended to use a freshly installed operating system;
@@ -16,7 +18,7 @@ Here is a short description for common installation of Subutai snap package on t
 4) Try to avoid installing any additional component to the system;
 5) Make sure that required network ports (listed in the next section) are not used in the system;
 6) System should have connection to the Internet;
-7) DHCP server should present in the LAN.
+7) A DHCP service should be present in the LAN.
 
 ## Required network ports
 * udp/53 - Internal DNS server;
