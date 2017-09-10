@@ -1,6 +1,6 @@
 > **Heads up!** 
 > ---------
-> If you want a quick and easy desktop installation inside an easy to remove virtual machine using VirtualBox try the [Launcher from the website](https://subutai.io/installation.html). It's not the most efficient way to try Subutai, but great for beginners, and for those who don't have the time to set everything up.
+> If you want a quick and easy desktop installation inside a virtual machine (easy to remove) using VirtualBox try the [Launcher from the website](https://subutai.io/installation.html). It's not the most efficient way to try Subutai, but it's great for beginners, and for those who don't have the time or knowledge.
 
 There are a [number](https://snapcraft.io/) of Linux distributions that support snap packages.  
 
