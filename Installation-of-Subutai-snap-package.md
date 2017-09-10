@@ -23,6 +23,7 @@ Here is a short description for common installation of Subutai snap package on t
 * udp/67 - Internal DHCP server;
 * tcp/80 - Virtual web services;
 * tcp/443 - Secure virtual web services; 
+* udp/1900 - Service discovery;
 * udp/6881 - P2P deamon;
 * tcp/8086 - Database storage for metrics; 
 * tcp/8443 - Subutai Console web interface;
