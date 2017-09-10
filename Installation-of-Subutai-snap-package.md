@@ -9,7 +9,7 @@ Here is a short description for common installation of Subutai snap package on t
 * MEMORY: 2GB or more (8GB+ recommended)
 * NICS: 1
 
-> NOTE: The second hard disk or partition will be used for container storage. 
+> NOTE: The second hard disk (HDD2) will be used for container storage. It can also be a partition or LV on the the first drive. 
 
 ## OS requirements 
 1) It's highly recommended to use a freshly installed operating system;
@@ -20,7 +20,7 @@ Here is a short description for common installation of Subutai snap package on t
 6) System should have connection to the Internet;
 7) A DHCP service should be present in the LAN.
 
-## Required network ports
+## Required network ports **(MUST be free)**
 * udp/53 - Internal DNS server;
 * udp/67 - Internal DHCP server;
 * tcp/80 - Virtual web services;
@@ -34,11 +34,13 @@ Here is a short description for common installation of Subutai snap package on t
 ## Installation snap package 
 The host should be connected to the Internet. 
 
-And you just need to execute the single command: `$ sudo snap install subutai --beta --devmode`
+And you just need to execute the single command: 
 
-Snapd will download snap package and install it. 
+```
+$ sudo snap install subutai --beta --devmode
+```
 
-You can make sure that package installed and check version using the following command: 
+Snapd will download the Subutai snap package and install it. After installation check that the package is installed and its version using the following command: 
 
 ```
 ubuntu@acer:~$ snap list
@@ -48,34 +50,40 @@ subutai       5.0.2         183               devmode
 ubuntu-image  0.12+real1    44    canonical   devmode
 ```
 
-## Initialization of storage volume for Subutai
-Subutai require BTRFS volume to be mounted to store templates containers. 
+## Initialization of BTRFS storage volume for Subutai
+Subutai require a BTRFS volume to be mounted to store containers and templates for containers. 
 
-You can use the following command to perform all required actions for that:
+Use the following command to add a BTRFS storage volume:
 
 `$ sudo /snap/subutai/current/bin/btrfsinit /dev/sdb`
 
-Make sure that you have changed disk `/dev/sdb` to any extra disk that you are planning to use. 
+Make sure to use the appropriate disk device `/dev/sdb`, which can also be a partition or logical volume.  
 
-After this action Subutai is ready to work container. 
+You now have a Subutai *Resource Host* (RH). You can start importing and running containers on it. You can add this RH to another peer or turn this RH into a peer itself. 
 
-## Installation management server
-Since subutai snap package is installed you can import management console to make this host act as a peer:
+To convert this RH into a peer see the next section.
+
+## Subutai Management Server (Peer) Installation
+
+Now that the Subutai snap package is installed, and you have an active RH, you can import the management server and console template to convert this host into a peer:
 
 `$ sudo subutai import management`
 
 ![image](https://user-images.githubusercontent.com/8612618/30246204-b43be686-9614-11e7-9861-c3481953564e.png)
 
-An output of this command should guide you have access to Subutai console.
+The command will output the Subutai Management Console's access URL.
 
-And Subutai peer is ready to use now.
+You Subutai Peer is ready to use now. Follow the [post installation guide](https://localhost) to get going.
 
-## List of tested operating systems
+## List of already tested operating systems:
+
 * Ubuntu Core 16.04;
 * Ubuntu Server 16.04;
 * Ubuntu Server 17.04; 
+* Ubuntu Desktop 16.04;
+* Ubuntu Desktop 17.04;
 * Mint 18.2.
 
-You can try to use any operating system with snapd install, but we never tested it. 
+TODO - Test Debian and Fedora
 
-If you can figure out special cases on it, please let us know to include it to the documentation. 
+Let us know what your experiences are on other operating systems that support snapd. We will update our documentation! Please note any special cases.
