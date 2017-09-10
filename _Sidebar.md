@@ -4,6 +4,8 @@
 
 [**Subutai Network**](https://github.com/subutai-io/snap/wiki/Subutai-Network)
 
+[**Installation of Subutai snap package**](https://github.com/subutai-io/snap/wiki/Installation-of-Subutai-snap-package)
+
 [**Create Ubuntu Core 16 cloud peer**](https://github.com/subutai-io/snap/wiki/Create-Ubuntu-Core-16-cloud-peer)
 
 [**Migration from Snappy Ubuntu 15 to Ubuntu Core 16**](https://github.com/subutai-io/snap/wiki/Migration-from-Snappy-Ubuntu-15-to-Ubuntu-Core-16)
@@ -15,4 +17,5 @@
    [How can I deploy Management template from different branches?](https://github.com/subutai-io/snap/wiki/How-can-I-deploy-Management-template-from-different-branches%3F)   
    [How to install several peers within the same LAN](https://github.com/subutai-io/snap/wiki/How-to-install-several-peers-within-the-same-LAN)   
    [How do I increase the size of the btrfs disk after installation](https://github.com/subutai-io/snap/wiki/How-do-I-increase-the-size-of-the-btrfs-disk-after-installation%3F)   
+   [Installation of snap package failed on VM](https://github.com/subutai-io/snap/wiki/Installation-of-snap-package-failed-on-VM)   
 </details>
