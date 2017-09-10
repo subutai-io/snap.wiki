@@ -67,6 +67,8 @@ The Subutai Snap contains the p2p daemon. Do **NOT** install p2p via a package o
 ### Known problems with the installation
 If you faced a problem with installing the snap package, please check details [here](https://github.com/subutai-io/snap/wiki/Installation-of-snap-package-failed-on-VM).
 
+On Mint you might have to log in and back out in a shell to see the subutai binary on your path.
+
 ## Initialization of BTRFS storage volume for Subutai
 Subutai requires a BTRFS volume to be mounted to store containers and templates for containers. 
 
@@ -97,7 +99,6 @@ You Subutai Peer is ready to use now. Follow the [post installation guide](https
 * Ubuntu Core 16.04
 * Ubuntu Server 16.04.3, 17.04
 * Ubuntu Desktop 16.04.3, 17.04
-* Debian Stretch, Jessie
 * Mint 18.2
 
 TODO - Test Debian and Fedora
