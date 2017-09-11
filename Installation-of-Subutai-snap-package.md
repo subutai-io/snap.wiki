@@ -2,9 +2,7 @@
 > ---------
 > If you want a quick and easy desktop installation inside a virtual machine using VirtualBox try the [Launcher from the website](https://subutai.io/installation.html). It's not the most efficient way to try Subutai, and the launchers are beta. They're a bit buggy thanks to VirtualBox. But it's good for those who don't have the knowledge or time to deal with these details.
 
-There are a [number](https://snapcraft.io/) of Linux distributions that support snap packages.  
-
-Here is a short description for common installation of Subutai snap package on the system with snapd. 
+There are a [number](https://snapcraft.io/) of Linux distributions that support snap packages. Here we guide you through installing the Subutai snap package on systems with snapd. 
 
 ## Hardware requirements 
 * CPU: Core i3 or higher
@@ -16,15 +14,15 @@ Here is a short description for common installation of Subutai snap package on t
 > NOTE: The second hard disk (HDD2) will be used for container storage. It can also be a partition or LV on the first drive. 
 
 ## OS requirements 
-1) It's highly recommended to use a freshly installed operating system;
-2) The operating system should have installed and updated snapd;
-3) All system components should be updated to the latest available version, including kernel and system libs;
-4) Try to avoid installing any additional component to the system;
-5) Make sure that required network ports (listed in the next section) are not used in the system;
-6) System should have connection to the Internet;
-7) A DHCP service should be present in the LAN.
+1) It's highly recommended to use a freshly installed operating system
+2) The operating system should have installed and updated snapd
+3) All system components should be updated to the latest available version, including kernel and system libs
+4) Try to avoid installing any additional component to the system
+5) Make sure that required network ports (listed in the next section) are not used in the system
+6) System should have connection to the Internet
+7) A DHCP service should be present in the LAN
 
-## Required network ports **(MUST be free)**
+## Required network ports
 * udp/53 - Internal DNS server;
 * udp/67 - Internal DHCP server;
 * tcp/80 - Virtual web services;
@@ -34,6 +32,10 @@ Here is a short description for common installation of Subutai snap package on t
 * tcp/8086 - Database storage for metrics; 
 * tcp/8443 - Subutai Console web interface;
 * tcp/8444 - Subutai Console Bi-Directional SSL interconnection; 
+
+### WARNING: dnsmasq
+
+Desktop flavors of distributions usually always have dnsmasq installed. Network Manager configures it automatically. Mint has this problem. Dnsmasq needs to be disabled, shutdown and port 53 freed to allow the Subutai snap's DNS service to run.
 
 ## Installing the snap package
 
