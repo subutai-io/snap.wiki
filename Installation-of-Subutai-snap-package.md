@@ -37,7 +37,7 @@ There are a [number](https://snapcraft.io/) of Linux distributions that support 
 
 Desktop flavors of distributions usually always have dnsmasq installed. Network Manager configures it automatically. Mint and Ubuntu Desktop systems have this problem. Dnsmasq needs to be disabled, shutdown and port 53 freed to allow the Subutai snap's DNS service to run.
 
-Follow the following HOWTO for Ubuntu Desktop [How to disable systemd-resolved in Ubuntu?](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu).
+Follow the following HOWTO for Ubuntu Desktop [How to disable systemd-resolved in Ubuntu?](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu)
 
 ## Installing the snap package
 
