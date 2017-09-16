@@ -43,6 +43,8 @@ Desktop flavors of distributions usually always have dnsmasq installed. Network 
 
 Follow the following HOWTO for Ubuntu Desktop [How to disable systemd-resolved in Ubuntu?](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu)
 
+This guide forgets to tell you to `killall dnsmasq`. Otherwise instances remain bound to port 53 and your installation will fail. dnsmasq will not start on reboot.
+
 ## Installing the snap package
 
 The host should be connected to the Internet, be systemd based, and have snapd installed. If snapd is not installed, you'll need to figure out how for your distribution. The Ubuntu Distribution flavors all come with snapd installed as of 16.04.3. The snapd can be installed for following distributions using these commands:
