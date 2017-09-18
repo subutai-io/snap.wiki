@@ -5,8 +5,7 @@ There are some filters that can be applied to avoid such collisions:
 - You can manually set IP address of the Management server:
  
   Create Subutai agent configuration file to replace default values:
-  `/var/lib/apps/subutai/current/agent.gcfg`
-
+  `/var/snap/subutai/current/agent.gcfg
   ```
 	[management]
 	host = 192.168.1.2
