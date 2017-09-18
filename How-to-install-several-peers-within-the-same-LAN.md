@@ -1,10 +1,10 @@
-By default auto discovery mechanism based on SSDP looking for any available peer in the LAN. It takes Management host address from the first received response. But if within the same LAN installed several Management host some collisions could appear. 
+The auto discovery mechanism is based on SSDP. It looks for any available peer in the LAN. It takes the Management host's address from the first received response. But if several peers are installed on the same LAN installed collisions could occur. 
 
-There are some filters that can be applied to avoid such collisions: 
+Filters can be applied to avoid such collisions: 
 
-- You can manually set IP address of the Management server:
+- You can manually set the IP address of the Management server:
  
-  Create Subutai agent configuration file to replace default values:
+  Create a Subutai Agent configuration file to override defaults:
   `/var/snap/subutai/current/agent.gcfg
   ```
 	[management]
@@ -14,8 +14,8 @@ There are some filters that can be applied to avoid such collisions:
 	server = 192.168.1.2
   ```
 
-- You can set fingerprint of the desired Management server: 
-  Create Subutai agent configuration file to replace default values:
+- You can also set the fingerprint of the desired Management server: 
+  Create a Subutai Agent configuration file to override defaults:
   `/var/lib/apps/subutai/current/agent.gcfg`
 
   ```
