@@ -2,7 +2,7 @@
 
 * [**Lxc**](https://linuxcontainers.org/lxc/introduction/), [**LxcFS**](https://linuxcontainers.org/lxcfs/introduction/), [**CgManager**](https://linuxcontainers.org/cgmanager/introduction/) provides a Linux container virtualization interface to allow Subutai components to manipulate kernel mechanisms like control groups, namespaces, etc.  
 
-* [**Nginx**](https://nginx.org/en/), [**Curl**](https://curl.haxx.se/), [**Dnsmasq**](http://www.thekelleys.org.uk/dnsmasq/doc.html) these well-known system components serve various networking needs in Subutai. For example, nginx provides reverse proxy functionality to access web-servers deployed in users' environments, dnsmasq provides DNS services for containers and a DHCP service for Subutai Resource Hosts. 
+* [**Nginx**](https://nginx.org/en/), [**Curl**](https://curl.haxx.se/), [**Dnsmasq**](http://www.thekelleys.org.uk/dnsmasq/doc.html) these well-known system components serve various networking needs in Subutai. For example, nginx provides reverse proxy functionality to access services (NOT just HTTP/S) deployed in users' environments, dnsmasq provides DNS services for containers and a DHCP service for Subutai Resource Hosts. 
 
 * [**InfluxDB**](https://influxdata.com/) is a time-series database used to store and manage monitoring data from both physical and virtual hosts.
 
