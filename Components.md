@@ -10,4 +10,4 @@
 
 * [**Subutai Agent**](https://github.com/subutai-io/agent) is a daemon written in Golang whose main task is to receive commands from the Subutai Social management server and execute them on Resource Hosts. Behind such a seemingly simple task are complex procedures like bidirectional ssl communication, gpg message encryption, different health and security checks, etc.   
 
-* [**Subutai CLI**](https://github.com/subutai-io/subos/wiki/CLI) is a set of commands which are meant to provide a control interface for different system components such as LXC, BTRFS, OVS, etc. The CLI is an abstraction layer between the system and the SS Management application, but may also be used manually.
+* [**Subutai CLI**](https://github.com/subutai-io/agent) is a set of commands which are meant to provide a control interface for different system components such as LXC, BTRFS, OVS, etc. The CLI is an abstraction layer between the system and the SS Management application, but may also be used manually.
