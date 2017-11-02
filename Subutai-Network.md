@@ -25,7 +25,9 @@ Open vSwitch (OVS) is installed on each Resource Host. It allows us to split the
 
 A fresh newly installed peer without any environment on it yet has following OVS configuration:
 ```
-Bridge lxc-br
+root@ubuntu:~# /snap/subutai-dev/current/bin/ovs-vsctl show
+f5cd6d8f-8fc4-4d34-bd44-cf5c3cf1c337
+    Bridge lxc-br
         Port lxc-br
             Interface lxc-br
                 type: internal
@@ -36,15 +38,24 @@ Bridge lxc-br
             tag: 1
             Interface "gw-1"
                 type: internal
-        Port "00163ee79b4a"
+        Port "00163e03bf05"
             tag: 1
-            Interface "00163ee79b4a"
-        Port "tunnel-46457"
+            Interface "00163e03bf05"
+        Port "tunnel-15813"
             tag: 1
-            Interface "tunnel-46457"
+            Interface "tunnel-15813"
                 type: vxlan
-                options: {key="8809929", remote_ip="10.219.208.2", stp_enable="true"}
-
+                options: {key="11623190", remote_ip="10.105.98.4", stp_enable="true"}
+        Port "tunnel-88645"
+            tag: 1
+            Interface "tunnel-88645"
+                type: vxlan
+                options: {key="11623190", remote_ip="10.105.98.2", stp_enable="true"}
+        Port "tunnel-31376"
+            tag: 1
+            Interface "tunnel-31376"
+                type: vxlan
+                options: {key="11623190", remote_ip="10.105.98.1", stp_enable="true"}
 ```
 
 ## VXLAN
