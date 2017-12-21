@@ -98,7 +98,7 @@ Now that the Subutai snap package is installed, and you have an active RH, you c
 
 The command will output the Subutai Management Console's access URL.
 
-You Subutai Peer is ready to use now. Follow the [post installation guide](https://localhost) to get going.
+You Subutai Peer is ready to use now. Follow the [post installation guide](https://github.com/subutai-io/base/wiki/Environment-application's-web) to get going.
 
 ## List of already tested operating systems:
 
