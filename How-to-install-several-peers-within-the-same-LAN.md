@@ -14,7 +14,7 @@ Filters can be applied to avoid such collisions:
 	server = 192.168.1.2
   ```
 
-- You must also set the fingerprint of the desired Management server: 
+- You can also set the fingerprint of the desired Management server: 
   Create a Subutai Agent configuration file to override defaults:
   `/var/lib/apps/subutai/current/agent.gcfg`
 
