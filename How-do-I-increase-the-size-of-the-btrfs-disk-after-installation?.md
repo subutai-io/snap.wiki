@@ -17,3 +17,9 @@ Filesystem      Size  Used Avail Use% Mounted on
 The same way you can delete block device from existing filesystem: 
 
 `# /snap/subutai-dev/current/bin/btrfs device delete /dev/sdc /var/snap/subutai-dev/common/lxc`
+
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
