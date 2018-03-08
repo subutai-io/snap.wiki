@@ -1,4 +1,4 @@
-The SubOS networking configuration is a key component of Subutai Social. It allows containers on peers around the world to connect, and seem as though they're located on the same LAN.
+The networking configuration is a key component of Subutai Peer. It allows containers on peers around the world to connect, and seem as though they're located on the same LAN.
 
 Many different components combined together to make this system work.
 
@@ -89,4 +89,9 @@ Environment owner can directly access containers via SSH. This functionality is 
  
  - The SSH-server inside the container handles this SSH connection.
 
-This is commonly used by the Subutai Tray Application for convenient SSH access. It can be installed on any desktop OS to make connecting uber easy. Users just choose which container he they want to SSH into via a pulldown on the system tray. It handles the p2p join into the environment and launches a terminal shell with the proper SSH command. 
+This is commonly used by the Subutai Control Center Application for convenient SSH access. It can be installed on any desktop OS to make connecting uber easy. Users just choose which container he they want to SSH into via a pulldown on the control center. It handles the p2p join into the environment and launches a terminal shell with the proper SSH command. 
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
