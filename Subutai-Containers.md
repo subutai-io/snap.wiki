@@ -82,3 +82,8 @@ Following resources may be limited by quota mechanism:
 
 Besides setting resource quota, Subutai allows setup threshold values; for example, threshold of 80% for CPU usage will trigger the alert in Agent which will be sent to Management server for further alert steps. By default, newly created container doesn't have any quota - it should be configured separately, after clone operation.  
 Both, quota values and threshold values are saved to container configuration file to allow Agent process read it during check background tasks.  
+
+<!--
+PARENT_PATH: /CLI
+ORIGIN: github
+-->
