@@ -109,3 +109,9 @@ You Subutai Peer is ready to use now. Follow the [post installation guide](https
 * Mint 18.2
 
 Let us know what your experiences are on other operating systems that support snapd. We will update our documentation! Please note any special cases.
+
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
