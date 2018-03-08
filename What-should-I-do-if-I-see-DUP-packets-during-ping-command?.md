@@ -21,3 +21,8 @@ You can add permanent disabling of packet forwarding to your system adding follo
 > Be aware that forwarding can be required on your system for some other tasks. 
 
 > Disabling this forwarding could break some services. 
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
