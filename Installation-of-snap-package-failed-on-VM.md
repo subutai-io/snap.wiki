@@ -13,3 +13,8 @@ There is a list of potential problems that prevent you from success installation
    * To fix this use method provided [here](https://github.com/subutai-io/snap/wiki/What-should-I-do-if-I-see-DUP-packets-during-ping-command%3F)
 
 After these changes installation should go successfully. 
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
