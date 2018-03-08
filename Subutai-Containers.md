@@ -84,6 +84,6 @@ Besides setting resource quota, Subutai allows setup threshold values; for examp
 Both, quota values and threshold values are saved to container configuration file to allow Agent process read it during check background tasks.  
 
 <!--
-PARENT_PATH: /CLI
+PARENT_PATH: /User Guides
 ORIGIN: github
 -->
