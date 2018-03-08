@@ -7,4 +7,9 @@ Currently, our continuous integration platform builds three branches of manageme
 [template]
 	branch = dev
 ```
- - specify required version as flag for import binding: `subutai import management -v dev`
+
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
