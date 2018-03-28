@@ -6,7 +6,7 @@ Container is a main component of whole Subutai architecture; based on Linux cont
 Here are a few words which better to be described before we start:  
  
 * **Resource Host**, **RH** - host with installed Subutai snap package (package includes Agent, LXC, OVS, BTRFS, etc.) which can run containers
-* **Management** - Java application deployed inside Subutai container which main purpose is to control Resource host, Peer, Environment, etc. Single Management container can control multiple Resource hosts. Management has web-interface which is accessible on `https://<Resource Host IP>:8338`  
+* **Management** - Java application deployed inside Subutai container which main purpose is to control Resource host, Peer, Environment, etc. Single Management container can control multiple Resource hosts. Management has web-interface which is accessible on `https://<Resource Host IP>:8443`  
 * **Peer** - logical unit which necessarily includes one Management container and at least one Resource host connected to this Management. All Resource hosts in the same LAN automatically connects to Management if it exists in this network and forms Peer. Each new Resource host connected to Management (except Resource Host, where Management located itself) should be manually approved in Management Web UI.   
 * **Environment** - logical structure formed by a set of common characteristics, such as single environment ID, P2P swarm and VLAN. Environment can be distributed to multiple resource hosts in single peer as well as to multiple peers and all containers inside this environment will have direct network access to each other; doesn't matter how "far" they are actually located.
 
