@@ -29,6 +29,7 @@ Filters can be applied to avoid such collisions:
    systemctl restart snap.subutai.agent-service.service
 ```
 
+Then go to Console, Resource Hosts section, find new RH and approve it
 <!--
 PARENT_PATH: /User Guides
 ORIGIN: github
