@@ -23,6 +23,12 @@ Filters can be applied to avoid such collisions:
 	fingerprint = CB7C8A7B567FB2C2ACC2873B04FAC2E9CC21424A
   ```
 
+- Last step is to restart agent on the secondary peer:
+
+```
+   systemctl restart snap.subutai.agent-service.service
+```
+
 <!--
 PARENT_PATH: /User Guides
 ORIGIN: github
